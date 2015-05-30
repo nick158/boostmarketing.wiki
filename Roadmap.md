@@ -14,7 +14,7 @@ Within the span of 6 days, Brian and Nicholas aim to have a simple framework of 
 * Near finishing each individual page and updating information
 * Finish updating images
 
-#June 3, 2015##
+###June 3, 2015###
 * Finish BOOST Marketing website
 
 Roadmap will be adjusted as the deadline draws closer.
