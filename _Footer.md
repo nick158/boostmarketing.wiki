@@ -1,0 +1,1 @@
+_All work was created by [Brian Lin](https://ca.linkedin.com/in/brian1999lin), [Nicholas Chan](https://www.linkedin.com/pub/nicholas-chan/96/77b/807), and Jay Shrivastava. Any attempt to copy work uploaded to this repository will result in disqualification in the event._
