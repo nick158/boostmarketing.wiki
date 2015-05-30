@@ -1,4 +1,6 @@
-Within the span of 6 days, Brian and Nicholas aim to have a simple framework of the website finished, while Jay does the visuals. As this project needs to be completed within an extremely short time frame, a template was used and modified to our liking.
+Within the span of 6 days, Brian and Nicholas aim to have the website finished, while Jay does the visuals. As this project needs to be completed within an extremely short time frame, a template was used and modified to our liking.
+
+***
 
 ### May 31, 2015###
 * Create all required pages and have basic information on them
@@ -6,7 +8,8 @@ Within the span of 6 days, Brian and Nicholas aim to have a simple framework of 
 
 ###June 1, 2015###
 * Continue working on required pages and updating information
-* Create any more required pages when needed
+* Create any more required pages as needed
+* Finish website framework
 * Finish locating images required
 
 ###June 2, 2015###
@@ -15,6 +18,9 @@ Within the span of 6 days, Brian and Nicholas aim to have a simple framework of 
 
 ###June 3, 2015###
 * Finish BOOST Marketing website
+
+###June 4, 2015 -###
+* Polish and edit information as needed
 
 Roadmap will be adjusted as the deadline draws closer.
 ***
